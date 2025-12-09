@@ -1,0 +1,25 @@
+h2 {
+  font-size: 60px;
+}
+h1{
+    size: 5px;
+  color: chartreuse;
+}
+
+h5{
+    size: 50px;
+  font-size: 40px;
+  margin-left: 800px;
+}
+button{
+    size: 40px;
+}
+h4{
+    color: aliceblue;
+}
+h6{
+    color: aliceblue;
+}
+textarea{
+  color: rgb(89, 255, 0);
+}
